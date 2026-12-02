@@ -1,0 +1,17 @@
+# 原始 PDF 资料（约 127 MB，不可变、可重新获取，不入库）
+*.pdf
+
+# Office 临时锁文件
+~$*
+.~lock.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统杂项
+Thumbs.db
+desktop.ini
+.DS_Store
